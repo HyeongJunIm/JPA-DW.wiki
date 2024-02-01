@@ -76,6 +76,8 @@
                 .orderBy(
                         question.id.desc()
                 )
+                .offset(pageable.getOffset())
+                .limit(pageable.getPageSize())
                 .fetch();
 
         List<QuestionListDto> result = new ArrayList<>();
