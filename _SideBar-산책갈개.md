@@ -24,5 +24,9 @@
 - [[[산책갈개]]] [[주문내역 리뷰작성 목록]]
 
 </details>
+<details><summary>QnA 게시판</summary>
 
+- [[[산책갈개]]] [[게시판 목록]]
+
+</details>
 
