@@ -1,9 +1,14 @@
-![마이페이지 내가 작성한 qna글](https://github.com/HyeongJunIm/JPA-DW/assets/141614134/7142f2f3-c28e-42be-ae87-58689f81f787)
+<h1>📌MyWriterQnAList</h1>
+
+✔️QnA 나의 작성글 목록
+ 
+  - 안녕하세요
+  - 안녕하세요
 
 
-<details><summary>마이페이지 내가작선한 QnA글 목록 코드</summary>
+🖥️ code
+<details><summary>MypageApiController.java</summary>
 
--MypageApiController.java 
 ```java
    /**
      * 내가 작성한 QnA리스트 목록 조회
@@ -26,8 +31,10 @@
 
 
 ```
+</details>
 
--QuestionRepositoryImpl.java 
+<details><summary>QuestionRepositoryImpl.java</summary> 
+
 ```java
   /**
      * 내가 작성한 QnA글 조회 쿼리
@@ -140,8 +147,9 @@
     }
 
 ```
+</details>
 
--mywrite.javascript
+<details><summary>mywrite.javascript</summary>
 
 ```javascript
   import * as list from './module/list.js';
@@ -274,4 +282,12 @@ function showUserQnAList(result) {
 
 
 ```
+</details>
+
+
+
+📸 view
+<details><summary>MyWriterQnAList</summary>
+
+![마이페이지 내가 작성한 qna글](https://github.com/HyeongJunIm/JPA-DW/assets/141614134/7142f2f3-c28e-42be-ae87-58689f81f787)
 </details>
